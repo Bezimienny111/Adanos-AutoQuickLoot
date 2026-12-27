@@ -64,3 +64,9 @@ The default radius is 7.5 m, adjustable from 1 to 20 m. Automatic mode checks ne
 **Theft protection** can use game checks or add a 10 m NPC check. Companions may also block collection. NPCs can still react to theft. For exclusions, add internal item IDs in `[Main]`, for example `IgnoredItems=It_Bradley_SlaveList;It_Gold;`. Restart after editing. Check inventory changes to confirm collection.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+## Licencja / License
+
+Własny kod projektu udostępniamy na [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-AutoQuickLoot/blob/main/LICENSE). [Kod źródłowy](https://github.com/Bezimienny111/Adanos-AutoQuickLoot) jest dostępny na GitHubie. Wybierz tag zgodny z numerem wydania.
+
+Original project code is licensed under the [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-AutoQuickLoot/blob/main/LICENSE). Get the [source code](https://github.com/Bezimienny111/Adanos-AutoQuickLoot) from the tag matching your release.
